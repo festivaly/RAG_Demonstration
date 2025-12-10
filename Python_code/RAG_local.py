@@ -1618,3 +1618,4 @@ def interactive_qa(retriever, config: Config):
 if __name__ == "__main__":
     main()
 
+
